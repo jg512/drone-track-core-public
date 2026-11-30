@@ -7,7 +7,7 @@ flying object it sees, with an ID that stays the same, its position and speed in
 see it), and a level that says how sure it is that the object is a drone.
 
 There is no GPU anywhere in it. The neural network is 140 KB. One camera at 480 px costs 5–11 ms per frame on one
-x86 CPU core in our tests (a Raspberry Pi 4 is the target, but it has not been measured on one yet).
+x86 CPU core in our tests (the target is a Raspberry Pi 4; it ran on one with four cameras at the hackathon, but no timings were logged there).
 
 <p align="center">
   <img src="docs/assets/three_drones_4_cameras.gif" width="760" alt="Three drones tracked with four cameras, map and 3D view">
@@ -157,7 +157,7 @@ the full-dataset numbers come from experiment scripts that are not yet ported in
 <p align="center"><sub>Winter site with people walking around. People stay unmarked, the drone keeps its ID. Footage: ETH
 dataset 5 (CC BY-NC-SA 4.0).</sub></p>
 
-**Not proven yet:** a run on a real Raspberry Pi, several days at one real site, and a bird test with a large bird
+**Not proven yet:** measured frame rates on a Raspberry Pi (it ran on a Pi 4 with four cameras at the hackathon, without logging), several days at one real site, and a bird test with a large bird
 dataset. Far drones are the weak spot. [Limits](docs/limits.md) has the full list; please read it before you rely on
 any of this.
 
@@ -170,7 +170,7 @@ roughly 20–35 W. No cloud, no subscription, no GPU.
 Computing, measured on one laptop-class CPU core (pinned) with the 4-camera ETH clip: 9.9 ms per camera frame
 (95th percentile 13.9 ms), under 300 MB of memory. The detector adapts its frame spacing to the camera's rate (12 fps
 and up). Projected to a Raspberry Pi 4 (3.75x slower, keeping two cores free): **two cameras at 15 fps or one at
-30 fps per Pi 4; four cameras need a Pi 5 or two Pi 4s; a Raspberry Pi 2 might carry one camera in a low-end profile with no margin, unproven**. Projected, not measured on a Pi. Details: [What it costs](docs/cost.md).
+30 fps per Pi 4; four cameras need a Pi 5 or two Pi 4s; a Raspberry Pi 2 might carry one camera in a low-end profile with no margin, unproven**. These are projections. At EDTH Berlin the pipeline ran on one Raspberry Pi 4 (2 GB) with four cameras, but frame rates and dropped frames were not logged, so the projection stands until someone measures it. Details: [What it costs](docs/cost.md).
 
 ## What is in the box
 

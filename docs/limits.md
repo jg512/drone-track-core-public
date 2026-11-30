@@ -6,7 +6,8 @@ What this does not do, or does not do well yet. Please read this before relying 
 
 **Not proven in the field**
 
-* No test on a real Raspberry Pi. The speed numbers are from a 2-core x86 sandbox.
+* No measurement on a real Raspberry Pi. It ran on a Pi 4 (2 GB) with four cameras at EDTH Berlin, but frame rates
+  and dropped frames were not logged. The speed numbers are from a 2-core x86 sandbox.
 * No multi-day recording. False-alarm rates come from 18.5 minutes of held-out clutter video and a few hundred
   bird, plane and helicopter tracks. That is far too little to state a rate per day.
 * No real birds at a real multi-camera site. A test on the FBD-SV-2024 bird dataset is prepared but not run yet.

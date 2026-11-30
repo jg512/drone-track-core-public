@@ -3,8 +3,8 @@
 [← Back to the README](../README.md) · See also: [Limits](limits.md)
 
 Short version: about **US$300–435 in hardware** for a site with four cameras, about 20–35 W of power for the whole site, no cloud, no
-subscription, no GPU. The catch is that nobody has run it on a Raspberry Pi yet: the computing numbers below are
-measured on a laptop-class CPU and projected to the Pi.
+subscription, no GPU. The catch: it ran on a Raspberry Pi 4 (2 GB) with four cameras at EDTH Berlin, but nothing was
+logged there. The computing numbers below are measured on a laptop-class CPU and projected to the Pi.
 
 ## Hardware for one site with four cameras
 
