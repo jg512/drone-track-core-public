@@ -1,0 +1,23 @@
+{
+ "cnn_detector.onnx": {
+  "sha256": "163fd16a6465b544d56ae892bc6353f31b3ee085b5c6f232eb97f8fa0182c6bd",
+  "bytes": 138390,
+  "input": "1 x 5 x 24 x 24 float32 (frame t, t-2, t-4 and two differences), per-crop normalised",
+  "training": "ETH dataset 2 first half of each of 4 camera videos; Halmstad visible clips with index % 3 != 0; CDnet development categories",
+  "note": "batch-norm folded; opset in the file"
+ },
+ "cnn_night.onnx": {
+  "sha256": "e463735ad8d2e1a890f726f5fc2c6196c37596d4f416f4586a5430b84ff3563c",
+  "bytes": 138390,
+  "input": "same as cnn_detector.onnx",
+  "note": "night variant; not switched on by Pipeline by default (see docs/limits.md)"
+ },
+ "track_classifiers.pkl": {
+  "sha256": "efa1620e5ab487fedb43e386105aec7097944d8cb2f3386920dd20ee91f85185",
+  "bytes": 1090446,
+  "sklearn_version_trained": "1.9.1",
+  "features": "v3 (FEATURE_NAMES_V3, 36 values)",
+  "training": "Halmstad visible clips (development sessions), CDnet development categories with pasted drones; never ETH",
+  "load_note": "pickled scikit-learn HistGradientBoosting; load with the same scikit-learn major.minor, or retrain with notebook 05"
+ }
+}

@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+*.egg-info/
+build/
+dist/
+notebooks/my_cnn.onnx
+notebooks/my_classifiers.pkl
+notebooks/*.mp4
+examples/eth_clip_3drones/

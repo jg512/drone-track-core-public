@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dronetrack"
+version = "1.6.1"
+description = "Find, follow and judge small drones with ordinary cameras on a small computer (CPU only)"
+readme = "README.md"
+license = {text = "Apache-2.0"}
+requires-python = ">=3.10"
+dependencies = ["numpy", "scipy", "opencv-contrib-python-headless", "onnxruntime", "scikit-learn"]
+
+[project.optional-dependencies]
+notebook = ["jupyter", "matplotlib", "pillow"]
+test = ["pytest"]
+train = ["torch", "onnx"]
+
+[tool.setuptools]
+packages = ["dronetrack"]
+
+[tool.setuptools.package-data]
+dronetrack = ["models/*", "data/*"]
+
+[tool.pytest.ini_options]
+markers = ["slow: runs the bundled real video (about 50 s)"]
